@@ -1,5 +1,15 @@
 # @betteroffice/vsdx-react
 
+## 0.3.3
+
+### Patch Changes
+
+- Updated dependencies [9f3b177]
+- Updated dependencies [b36aefc]
+- Updated dependencies [5db4f61]
+  - @betteroffice/vsdx@0.3.3
+  - @betteroffice/vsdx-i18n@0.3.3
+
 ## 0.3.2
 
 ### Patch Changes

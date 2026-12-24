@@ -1,5 +1,11 @@
 # @betteroffice/docx-i18n
 
+## 0.8.0
+
+### Minor Changes
+
+- 6f9d814: `<ToolbarCommand id="paste" />` now renders a split button with Paste and Paste text only. Its `className` now lands on the wrapper around both buttons, so CSS aimed at the button must target the inner button. **Breaking:** `LocaleStrings` gains four required keys under `pasteOptions`.
+
 ## 0.7.1
 
 ## 0.7.0
